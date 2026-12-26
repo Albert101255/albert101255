@@ -10,7 +10,9 @@
 
 <p align="center">
   <a href="https://github.com/Albert101255">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/abraham-albert-6473793a0">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/abraham-albert-6473793a0">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/albert101255/">LeetCode</a> ·
+  <a href="https://www.hackerrank.com/profile/abrahamalbert101">HackerRank</a>
 </p>
 
 ---
@@ -76,3 +78,5 @@ SRM Easwari Engineering College, Chennai
 
 - **GitHub:** [github.com/Albert101255](https://github.com/Albert101255)
 - **LinkedIn:** [linkedin.com/in/abraham-albert-6473793a0](https://www.linkedin.com/in/abraham-albert-6473793a0)
+- **LeetCode:** [leetcode.com/u/albert101255](https://leetcode.com/u/albert101255/)
+- **HackerRank:** [hackerrank.com/profile/abrahamalbert101](https://www.hackerrank.com/profile/abrahamalbert101)
