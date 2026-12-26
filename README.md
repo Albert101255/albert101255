@@ -38,7 +38,6 @@ My work spans REST API architecture, authentication & role-based access control 
 
 ## More Projects
 
-- **[StockForge](https://github.com/Albert101255/-StockForge-Multi-Platform-Inventory-Management-System)** (**[Live App](https://albert101255.github.io/-StockForge-Multi-Platform-Inventory-Management-System/)**) — Full-stack inventory management system with RBAC, transactional stock ledger, and analytics *(React, Express, Prisma)*.
 - **[PathForge](https://github.com/Albert101255/PathForge)** (**[Live Visualizer](https://albert101255.github.io/PathForge/)**) — Interactive pathfinding visualizer for A*, Dijkstra, BFS, and DFS with a decoupled algorithm engine and CTest unit tests *(C++17, SFML, CMake)*.
 - **[Manufacturing Production Monitoring](https://github.com/Albert101255/ManufacturingProductionMonitoring)** — Modular automotive manufacturing line monitoring system featuring Selection Sort, Linear/Binary Search benchmarking, duplicate detection, and CSV reporting *(C++17, STL)*.
 - **[Albert macOS Dock](https://github.com/Albert101255/albert-macos-dock)** (**[Live Demo](https://albert101255.github.io/albert-macos-dock/)**) — GNOME Shell dock extension with smooth cosine-interpolated macOS-style icon magnification and neighbor displacement *(JavaScript)*.
